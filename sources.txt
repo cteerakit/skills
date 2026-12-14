@@ -1,3 +1,9 @@
 # Other people's skills. One repo per line, then the skills to install from it:
 #   owner/repo skill-one skill-two
 # Read a skill before adding it: agents follow its instructions.
+
+# Lauren Tan's pstack (original)
+https://github.com/cursor/plugins/tree/main/pstack/skills/unslop unslop
+
+# Matt Pocock. grill-me and grill-with-docs need grilling and domain-modeling.
+mattpocock/skills grill-me grill-with-docs grilling domain-modeling
