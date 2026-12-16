@@ -10,3 +10,6 @@ mattpocock/skills grill-me grill-with-docs grilling domain-modeling
 
 # shadcn/ui component guidance
 shadcn-ui/ui shadcn
+
+# Google Chrome. Current web platform best practices for HTML, CSS and client-side JS
+GoogleChrome/modern-web-guidance modern-web-guidance
