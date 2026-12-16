@@ -13,3 +13,9 @@ shadcn-ui/ui shadcn
 
 # Google Chrome. Current web platform best practices for HTML, CSS and client-side JS
 GoogleChrome/modern-web-guidance modern-web-guidance
+
+# Cloudflare. Finding and safely running cf commands
+cloudflare/skills cf-cli
+
+# Infisical. CLI setup and getting secrets into apps, Docker and CI
+Infisical/ai-skills infisical-setup
